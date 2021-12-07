@@ -1,0 +1,1 @@
+> **Synth components.** This section contains the complete list of tools and components used to design the Synth project.
