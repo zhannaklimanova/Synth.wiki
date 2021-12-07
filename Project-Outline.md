@@ -17,10 +17,10 @@ The project idea was motivated by existing physical synthesizers and the [virtua
 
 
 ## Velocity Change
-![IMG_8751](https://user-images.githubusercontent.com/59708333/145099106-a68565ff-1784-4d25-9053-cbdb7ea20b83.JPG) <br>
+![image](https://user-images.githubusercontent.com/59708333/145099856-929841ff-59b5-44e0-8ede-2dac7bd4d312.png) <br>
 ## Program Change - Instrument
-![IMG_8754](https://user-images.githubusercontent.com/59708333/145099079-42fed2d2-5def-44f1-935d-ba1f53e7b9e8.JPG) <br>
+![image](https://user-images.githubusercontent.com/59708333/145099787-ce558216-c6bc-46b5-87bf-e28bc40266c6.png) <br>
 ## Octave Range 
-![IMG_8752](https://user-images.githubusercontent.com/59708333/145099036-6e462a68-4085-4c15-958e-bc07a2c2d9bd.jpg) <br>
+<img width="353" alt="Screen Shot 2021-12-07 at 15 13 21" src="https://user-images.githubusercontent.com/59708333/145099566-a3a1b929-24ae-4c69-875d-0e53376721f1.png"> <br>
 
 
