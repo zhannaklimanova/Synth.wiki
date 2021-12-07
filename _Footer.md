@@ -1,1 +1,1 @@
-Synth
+Music and Audio Computing I - McGill University 
