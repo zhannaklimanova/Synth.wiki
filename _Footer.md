@@ -1,1 +1,1 @@
-Music and Audio Computing I - McGill University 
+Music and Audio Computing I  
