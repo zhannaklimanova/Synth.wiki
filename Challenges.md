@@ -1,0 +1,1 @@
+> **Challenges encountered.** This section covers the challenges encountered during project development and what corrective actions were taken as a result.
