@@ -1,0 +1,1 @@
+> **Further improvements on the Synth.** This sections contains an outline of the potential upgrades that could be made on future iterations of the project.
