@@ -1,1 +1,1 @@
-> **Synth project description.** This section contains a detailed outline of the Synth features.
+> **Synth project description.** This section contains a detailed outline of the Synth components. 
