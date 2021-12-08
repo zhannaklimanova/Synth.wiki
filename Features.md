@@ -7,7 +7,7 @@ Each of the buttons is connected to an Arduino pin with copper wires. To ensure 
 
 When a pushbutton is pressed, a NOTE-ON MIDI message is sent with the corresponding status byte = 144, data byte 1 = MIDI note number, and data byte 2 = note velocity. When a pushbutton is released, a NOTE-OFF MIDI message is sent with the corresponding status byte = 128, data byte 1 = MIDI note number, and data byte 2 = 0. Both messages are transferred on channel 0. 
 
-A single pushbutton press-release will trigger one NOTE-ON and one NOTE-OFF message. If a pushbutton is pressed and held in a depressed state, NOTE-ON messages are sent as pulsating beats. This unique functionality was implemented deliberately to demonstrate the [velocity change](https://github.com/zhannaklimanova/Synth/wiki/Features/_edit#velocity-change) functionality when varying the luminosity to the photoresistor. 
+A single pushbutton press-release will trigger one NOTE-ON and one NOTE-OFF message. If a pushbutton is pressed and held in a depressed state, NOTE-ON messages are sent as pulsating beats. This unique functionality was implemented deliberately to demonstrate the [velocity change](https://github.com/zhannaklimanova/Synth/wiki/Features#velocity-change) functionality when varying the luminosity to the photoresistor. 
 
 ### Key Mappings
 |Note Name|MIDI Number|Frequency (Hz)| 
