@@ -1,7 +1,7 @@
 > **Synth project features.** This section contains a detailed description of the Synth components. 
 
 # Keyboard 
-The keyboard part of the Synth is implemented with 13 pushbuttons, where each is mapped to a [default 4th octave note frequency](https://github.com/zhannaklimanova/Synth/wiki/Features/_edit#key-mappings) - C4 corresponds to the leftmost white key and C5 corresponds to the rightmost white key. The pushbuttons are topped with a 1cm x 1cm x 0.4cm piece of styrofoam to increase the surface area of the button and to visually imitate a real synthesizer keyboard. The trade-off with using styrofoam is that the snapping noise that occurs when pressing a pushbutton is amplified.
+The keyboard part of the Synth is implemented with 13 pushbuttons, where each is mapped to a [default 4th octave note frequency](https://github.com/zhannaklimanova/Synth/wiki/Features#key-mappings) - C4 corresponds to the leftmost white key and C5 corresponds to the rightmost white key. The pushbuttons are topped with a 1cm x 1cm x 0.4cm piece of styrofoam to increase the surface area of the button and to visually imitate a real synthesizer keyboard. The trade-off with using styrofoam is that the snapping noise that occurs when pressing a pushbutton is amplified.
 
 Each of the buttons is connected to an Arduino pin with copper wires. To ensure the usability of the keyboard interface, the copper wires had to be manually measured, cut, and connected very close to the breadboard. Some wires ended up overlapping, so it was necessary to insulate them with rubber tubes to isolate the current flow. Additionally, it was also possible to exclude the use of individual resistors with each pushbutton and instead make use of the internal Arduino pull-up resistor. A pull-up resistor is initialized with the following code: `pinMode(pinNumber, INPUT_PULLUP)`. <br>
 
@@ -47,7 +47,7 @@ To get a full understanding of the maximum and minimum values of the potentiomet
 ![image](https://user-images.githubusercontent.com/59708333/145099787-ce558216-c6bc-46b5-87bf-e28bc40266c6.png) <br>
 
 # Octave Range 
-The [octave range](https://github.com/zhannaklimanova/Synth/wiki/Project-Outline/_edit#octaves) functionality is implemented with 7 pushbuttons. Each pushbutton can be pressed to temporarily change the octave range of the 13 keys. As soon as an octave-change pushbutton is released, the 13 keys return to their [default key mapped 4th octave range](https://github.com/zhannaklimanova/Synth/wiki/Features/_edit#key-mappings). The relative positioning of the octave-change pushbuttons and the 13 keyboard keys is such that the left hand can control the octave while the right hand can play the keys. <br>
+The [octave range](https://github.com/zhannaklimanova/Synth/wiki/Project-Outline/_edit#octaves) functionality is implemented with 7 pushbuttons. Each pushbutton can be pressed to temporarily change the octave range of the 13 keys. As soon as an octave-change pushbutton is released, the 13 keys return to their [default key mapped 4th octave range](https://github.com/zhannaklimanova/Synth/wiki/Features#key-mappings). The relative positioning of the octave-change pushbuttons and the 13 keyboard keys is such that the left hand can control the octave while the right hand can play the keys. <br>
 
 ### Octaves
 |Octave Number|Minimum Frequency (Hz)| Maximum Frequency (Hz)| 
