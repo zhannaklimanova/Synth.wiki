@@ -1,4 +1,4 @@
-> **Component characterization report.** This section discusses the data obtained from potentiometer and photoresistor component characterization stage of the project.
+> **Component characterization report.** This section discusses the data obtained after performing potentiometer and photoresistor component characterization.
 
 # Photoresistor
 In order to correctly implement the photoresistor in the program, it first had to be tested in a variety of lighting conditions to simulate being located in different environments. This process is called sensor characterization as the photoresistor technically functions as a light sensor. The values reported in the first [table below](https://github.com/zhannaklimanova/Synth/wiki/Component-Characterization/_edit#reported-photoresistor-values-under-different-lighting-conditions) correspond to the photoresistor being placed under 6 different lighting conditions and sampled at a rate of 200 ms. <br>
