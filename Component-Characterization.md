@@ -230,10 +230,13 @@ The [summarized values](https://github.com/zhannaklimanova/Synth/wiki/Component-
 ## Converted Photoresistor Values Under Different Lighting Conditions SUMMARY
 <img width="811" alt="Screen Shot 2021-12-07 at 18 31 58" src="https://user-images.githubusercontent.com/59708333/145122213-a113a38e-8962-4c81-b76f-647072dfac45.png"> <br>
 
-
-
+______________
 
 # Potentiometer
+In order to correctly implement the potentiometer in the program, it first had to be characterized for its maximum, nominal, and minimum values. The values reported in the [table below](https://github.com/zhannaklimanova/Synth/wiki/Component-Characterization/_edit#reported-potentiometer-values-with-low-sampling-rate) correspond to the potentiometer knob being slowly turned while the resistance was sampled at a rate of 200 ms. <br>
+
+After performing potentiometer characterization, it was determined that the minimum and maximum values reported by the sensor would not exceed 0 and 1023 respectively. Based on these values, the formula below mapped the [0, 1023] potentiometer range to the [0, 127] PROGRAM_CHANGE data byte range. <br>
+`New_Value = ( (Old Value – Sensor_Min) / (Sensor_Max– Sensor_Min) ) * (MIDI_Max – MIDI_Min) + MIDI_Min` <br>
 
 ## Reported Potentiometer Values With Low Sampling Rate
 | Potentiometer Values |
