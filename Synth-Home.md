@@ -11,3 +11,4 @@ The project idea was motivated by existing physical synthesizers and the [virtua
 [Synth Demo Part II: octave range](https://github.com/zhannaklimanova/Synth/blob/main/README.md#synth-functionality-ii-octave-range) <br>
 
 <img width="885" alt="Screen Shot 2021-12-07 at 14 03 39" src="https://user-images.githubusercontent.com/59708333/145090312-7bbe1df5-44f5-41e0-b8c1-4f58c0670475.png"><br>
+![Screenshot 2021-12-08 045715](https://user-images.githubusercontent.com/59708333/145150725-31d19e8c-5ed3-40f7-a8f9-acb61ef8d6d3.png)<br>
