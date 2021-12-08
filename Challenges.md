@@ -14,4 +14,4 @@
 # Octave Range Functionality
 |Challenge Encountered|Description|Solution Implemented| 
 | :---| ----| ----|
-|Debugging Electrical Components|During algorithm testing, oftentimes electrical components were the sole reason of bugs and poor performance.|Learning to use a voltmeter to test the current in the wires saved a lot of time troubleshooting the circuit. Faulty electrical components were found very quickly and replaced accordingly.|
+|Debugging Electrical Components|During algorithm testing, oftentimes, electrical components were the sole reason of bugs and poor performance.|Learning to use a voltmeter to test the current in the wires saved a lot of time troubleshooting the circuit. Faulty electrical components were found very quickly and replaced accordingly.|
