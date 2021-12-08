@@ -1,4 +1,4 @@
-> **Synth project features.** This section contains a detailed description of the Synth components. 
+> **Synth project features.** This section contains a detailed description of the Synth features. 
 
 # Keyboard 
 The keyboard part of the Synth is implemented with 13 pushbuttons, where each is mapped to a [default 4th octave note frequency](https://github.com/zhannaklimanova/Synth/wiki/Features#key-mappings) - C4 corresponds to the leftmost white key and C5 corresponds to the rightmost white key. The pushbuttons are topped with a 1cm x 1cm x 0.4cm piece of styrofoam to increase the surface area of the button and to visually imitate a real synthesizer keyboard. The trade-off with using styrofoam is that the snapping noise that occurs when pressing a pushbutton is amplified.
