@@ -1,7 +1,7 @@
 > **Component characterization report.** This section discusses the data obtained after performing potentiometer and photoresistor component characterization.
 
 # Photoresistor
-In order to correctly implement the photoresistor in the program, it first had to be tested in a variety of lighting conditions to simulate being located in different environments. This process is called sensor characterization as the photoresistor technically functions as a light sensor. The values reported in the first [table below](https://github.com/zhannaklimanova/Synth/wiki/Component-Characterization/_edit#reported-photoresistor-values-under-different-lighting-conditions) correspond to the photoresistor being placed under 6 different lighting conditions and sampled at a rate of 200 ms. <br>
+In order to correctly implement the photoresistor in the program, it first had to be tested in a variety of lighting conditions to simulate being located in different environments. This process is called sensor characterization as the photoresistor technically functions as a light sensor. The values reported in the first [table below](https://github.com/zhannaklimanova/Synth/wiki/Component-Characterization#reported-photoresistor-values-under-different-lighting-conditions) correspond to the photoresistor being placed under 6 different lighting conditions and sampled at a rate of 200 ms. <br>
 <br>
 **Flashlight Directly Above**: placement of a flashlight directly above the photoresistor - corresponds to maximum luminosity. <br>
 **Flashlight Hovering**: placement of a flashlight 4 cm above the photoresistor - correspond to a luminosity slightly below maximum.<br>
