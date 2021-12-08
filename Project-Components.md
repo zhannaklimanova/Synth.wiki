@@ -3,7 +3,7 @@
 # Keyboard Functionality
 |Component Name|Quantity|Use Description| 
 | :---| ----| ----|
-|Arduino MEGA|1x|Used to connect the circuitry to analogue and digital pins.|
+|Arduino MEGA|1x|Used to connect the circuitry to analogue, digital, GND, and 5V pins; as well as to send MIDI messages to the serial port.|
 |Pushbuttons|13x|Each pushbutton was associated with a designated keyboard key.|
 |Jumper Wires|15x|Used for connecting components to digital pins.|
 |Copper Wires|41x|Used for connecting components together.|
@@ -40,8 +40,8 @@
 |Component Name|Quantity|Use Description| 
 | :---| ----| ----|
 |Blow Torch|1x|Used to shrink the rubber insulator around the copper wire.|
-|Multimeter (Voltmeter)|1x|Used during circuit debugging purposes.|
+|Multimeter (Voltmeter)|1x|Used for circuit debugging purposes.|
 |Wire Cutters|1x|Used to cut copper wires of varied length.|
-|Wire Pliers|1x|Used to bend copper wires to the necessary length.|
+|Wire Pliers|1x|Used to bend copper wires.|
 |Baking Sheet|1x|Used hold all breadboards together.|
 |Superglue|1x|Used to gently glue pushbuttons to the styrofoam covers.|
