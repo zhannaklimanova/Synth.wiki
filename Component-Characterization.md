@@ -1,6 +1,19 @@
-> **Component characterization report.** This section discusses the comprehensive data obtained from potentiometer and photoresistor components' characterization during the initial stages of the project.
+> **Component characterization report.** This section discusses the data obtained from potentiometer and photoresistor component characterization stage of the project.
 
 # Photoresistor
+In order to correctly implement the photoresistor in the program, it first had to be tested in a variety of lighting conditions to simulate being located in different environments. This process is called sensor characterization as the photoresistor technically functions as a light sensor. The values reported in the first [table below](https://github.com/zhannaklimanova/Synth/wiki/Component-Characterization/_edit#reported-photoresistor-values-under-different-lighting-conditions) correspond to the photoresistor being placed under 6 different lighting conditions and sampled at a rate of 200 ms. <br>
+<br>
+**Flashlight Directly Above**: placement of a flashlight directly above the photoresistor - corresponds to maximum luminosity. <br>
+**Flashlight Hovering**: placement of a flashlight 4 cm above the photoresistor - correspond to a luminosity slightly below maximum.<br>
+**Daylight**: photoresistor placement in sunny, indoors conditions - correspond to a slightly bright luminosity.<br>
+**Shade**: photoresistor placement in minimal lighting, indoors conditions - corresponds to a nominal luminosity.<br>
+**Finger Covering**: placement of a finger on top of the photoresistor - corresponds to a minimal luminosity.<br>
+**Dark Fabric Covering**: placement of an opaque, black piece of cloth over the photoresistor - corresponds to the lowest luminosity.<br>
+
+The output is summarized by the [following table](https://github.com/zhannaklimanova/Synth/wiki/Component-Characterization/_edit#reported-photoresistor-values-under-different-lighting-conditions-summary). After performing sensor characterization, it was determined that the minimum and maximum values reported by the sensor would not exceed 0 and 1023 respectively. Based on these values, the formula below mapped the [0, 1023] photoresistor range to the [0, 127] NOTE_ON velocity data byte range. The photoresistor was then [tested in the same conditions](https://github.com/zhannaklimanova/Synth/wiki/Component-Characterization/_edit#converted-photoresistor-values-under-different-lighting-conditions) again, but with the formula dynamically converting each value. <br>
+`New_Value = ( (Old Value – Sensor_Min) / (Sensor_Max– Sensor_Min) ) * (MIDI_Max – MIDI_Min) + MIDI_Min` <br>
+
+The [summarized values](https://github.com/zhannaklimanova/Synth/wiki/Component-Characterization/_edit#converted-photoresistor-values-under-different-lighting-conditions-summary) demonstrated that under the **Shade** conditions, the reported velocity would be quite low. A velocity in the 20-35 range is not very audible and given that the **Shade** condition is most common indoors (which is where the Synth will mostly be located) the photoresistor range would not be exploited very well. A decision was then made to raise the MIDI_Min velocity from 0 to 35 to ensure that the Synth could play values at any range and while still being able to vary the velocity of any note.
 
 ## Reported Photoresistor Values Under Different Lighting Conditions
 |Flashlight Directly Above| Flashlight Hovering|Daylight|Shade|	Finger Covering|Dark Fabric Covering|
@@ -9,7 +22,7 @@
 |900|	802|	622|	326|	200|	3
 |899|	803|	629|	322|	199|	3
 |898|	802|	639|	320|	198|	3
-|898|	802|	649|	318|	197|	3|
+|898|	802|	649|	318|	197|	3
 |898|	803|	658|	317|	196|	3
 |898|	801|	662|	316|	197|	3
 |899|	803|	663|	315|	201|	3
@@ -107,6 +120,7 @@
 |930|	762|	689|	307|	183|	3
 
 
+## Reported Photoresistor Values Under Different Lighting Conditions SUMMARY
 <img width="809" alt="Screen Shot 2021-12-07 at 18 31 34" src="https://user-images.githubusercontent.com/59708333/145122292-16f8ddb1-9caf-46e2-8dd8-1640cedeb142.png"> <br>
 
 ## Converted Photoresistor Values Under Different Lighting Conditions
@@ -213,6 +227,7 @@
 | 120 | 108 | 48 | 27 | 8 | 1
 | 119 | 108 | 48 | 27 | 8 | 1
 
+## Converted Photoresistor Values Under Different Lighting Conditions SUMMARY
 <img width="811" alt="Screen Shot 2021-12-07 at 18 31 58" src="https://user-images.githubusercontent.com/59708333/145122213-a113a38e-8962-4c81-b76f-647072dfac45.png"> <br>
 
 
