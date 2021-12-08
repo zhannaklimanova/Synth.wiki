@@ -47,7 +47,7 @@ To get a full understanding of the maximum and minimum values of the potentiomet
 ![image](https://user-images.githubusercontent.com/59708333/145099787-ce558216-c6bc-46b5-87bf-e28bc40266c6.png) <br>
 
 # Octave Range 
-The [octave range](https://github.com/zhannaklimanova/Synth/wiki/Project-Outline/_edit#octaves) functionality is implemented with 7 pushbuttons. Each pushbutton can be pressed to temporarily change the octave range of the 13 keys. As soon as an octave-change pushbutton is released, the 13 keys return to their [default key mapped 4th octave range](https://github.com/zhannaklimanova/Synth/wiki/Features#key-mappings). The relative positioning of the octave-change pushbuttons and the 13 keyboard keys is such that the left hand can control the octave while the right hand can play the keys. <br>
+The [octave range](https://github.com/zhannaklimanova/Synth/wiki/Features#octaves) functionality is implemented with 7 pushbuttons. Each pushbutton can be pressed to temporarily change the octave range of the 13 keys. As soon as an octave-change pushbutton is released, the 13 keys return to their [default key mapped 4th octave range](https://github.com/zhannaklimanova/Synth/wiki/Features#key-mappings). The relative positioning of the octave-change pushbuttons and the 13 keyboard keys is such that the left hand can control the octave while the right hand can play the keys. <br>
 
 ### Octaves
 |Octave Number|Minimum Frequency (Hz)| Maximum Frequency (Hz)| 
