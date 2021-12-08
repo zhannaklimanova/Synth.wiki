@@ -1,6 +1,6 @@
 > **Synth components.** This section contains the complete list of tools and components used to design the Synth project. 
 
-# Keyboard Component
+# Keyboard Functionality
 |Component Name|Quantity|Use Description| 
 | :---| ----| ----|
 |Arduino MEGA|1x|Used to connect the circuitry to analogue and digital pins.|
@@ -11,7 +11,7 @@
 |Rubber Insulator|15x|Isolated copper wire current.|
 |Breadboard|4x|Used to build the circuit.|
 
-# Velocity Change Component
+# Velocity Change Functionality
 |Component Name|Quantity|Use Description| 
 | :---| ----| ----|
 |Resistor|1x|Used for obtaining a variable voltage across the photoresistor.|
@@ -21,7 +21,7 @@
 |Jumper Wires|2x|Used to ground the circuit.|
 |Rubber Insulator|1x|Isolated copper wire current.|
 
-# Program Change Component
+# Program Change Functionality
 |Component Name|Quantity|Use Description| 
 | :---| ----| ----|
 |Potentiometer|1x|Used to read PROGRAM_CHANGE values.|
@@ -29,7 +29,7 @@
 |Rubber Insulator|1x|Isolated copper wire current.|
 |Breadboard|1x|Used to build the circuit.|
 
-# Octave Range Component
+# Octave Range Functionality
 |Component Name|Quantity|Use Description| 
 | :---| ----| ----|
 |Pushbuttons|7x|Used to perform octave change operation.|
