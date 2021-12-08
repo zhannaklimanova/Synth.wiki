@@ -1,4 +1,4 @@
-# [🏠 Synth Home](https://github.com/zhannaklimanova/Synth/wiki)
+# [🏠 Synth Home](https://github.com/zhannaklimanova/Synth/wiki/Synth-Home)
 
 [Features](https://github.com/zhannaklimanova/Synth/wiki/Features) <br>
 [Project Components](https://github.com/zhannaklimanova/Synth/wiki/Project-Components) <br>
